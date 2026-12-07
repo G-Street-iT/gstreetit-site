@@ -714,14 +714,15 @@ const CONFIG = {
   INQUIRY_ENDPOINT: "https://kyyzqqbmvjugfotukkoh.supabase.co/functions/v1/it-inquiry",  // gstreet-planner project
 
   // Prices are hidden on purpose (Tony, Dec 2026). price: null shows "Custom quote".
+  // hidePrice: true leaves the price line off the card entirely.
   PLANS: [
     { name: "Home Tech Help", for: "Homes & individuals", price: null, unit: "", blurb: "Fix-it help for the computers, Wi-Fi and gadgets at home.",
       items: ["Remote or in-home visits", "Virus & pop-up cleanup", "New computer setup & data transfer", "Wi-Fi, printers & smart TVs", "Patient, plain-English help"], cta: "Book Home Help" },
-    { name: "Business Essentials", for: "1–15 users", price: null, unit: "", blurb: "Your outsourced help desk with proactive monitoring built in.",
+    { name: "Business Essentials", for: "1–15 users", price: null, unit: "", hidePrice: true, blurb: "Your outsourced help desk with proactive monitoring built in.",
       items: ["Unlimited remote help desk", "24/7 monitoring & patching", "Managed antivirus / EDR", "Microsoft 365 user management", "Monthly health report"], cta: "Get a Free Assessment" },
-    { name: "Business Complete", for: "Growing teams", price: null, unit: "", badge: "Most popular", feat: true, blurb: "Everything in Essentials plus on-site care and full protection.",
+    { name: "Business Complete", for: "Growing teams", price: null, unit: "", hidePrice: true, badge: "Most popular", feat: true, blurb: "Everything in Essentials plus on-site care and full protection.",
       items: ["Everything in Essentials", "On-site visits included", "Backup & disaster recovery", "Firewall & network management", "Security awareness training", "Quarterly tech planning"], cta: "Get a Free Assessment" },
-    { name: "Projects", for: "One-time work", price: null, unit: "", blurb: "Flat-rate quotes for the bigger jobs.",
+    { name: "Projects", for: "One-time work", price: null, unit: "", hidePrice: true, blurb: "Flat-rate quotes for the bigger jobs.",
       items: ["Office networks & Wi-Fi", "Office moves & new buildouts", "Server & cloud migrations", "Security cameras & door access", "Microsoft 365 / email migrations"], cta: "Request a Quote" },
   ],
   PLANS_NOTE: "Every quote is built around your needs. You get an exact written quote before any work begins.",
@@ -832,7 +833,7 @@ const check = svg('<path d="M5 12l5 5L20 7"/>', 2.4);
 $("#planGrid").innerHTML = CONFIG.PLANS.map(p => `
   <div class="plan${p.feat ? " feat" : ""}">${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ""}
     <div style="display:grid;gap:6px"><span class="for">${esc(p.for)}</span><h3>${esc(p.name)}</h3></div>
-    <div class="price">${p.price == null ? `<b style="font-size:1.6rem">Custom quote</b>` : `<span>from</span><b>$${p.price}</b><span>${esc(p.unit)}</span>`}</div>
+    ${p.hidePrice ? "" : `<div class="price">${p.price == null ? `<b style="font-size:1.4rem">Custom quote</b>` : `<span>from</span><b>$${p.price}</b><span>${esc(p.unit)}</span>`}</div>`}
     <p class="blurb">${esc(p.blurb)}</p>
     <ul>${p.items.map(i => `<li>${check}<span>${esc(i)}</span></li>`).join("")}</ul>
     <a class="btn ${p.feat ? "btn-hot" : "btn-ghost"}" href="#contact" data-plan="${esc(p.name)}">${esc(p.cta)}</a>
