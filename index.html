@@ -517,9 +517,9 @@ footer ul a:hover{color:var(--accent-hi)}
 <section class="band" id="plans" aria-labelledby="planTitle">
   <div class="wrap">
     <div class="sec-head">
-      <span class="label">Plans &amp; pricing</span>
-      <h2 id="planTitle">Straight answers on price.</h2>
-      <p class="lede">Most IT companies make you book a sales call just to hear a number. Here are ours. Every business plan starts with a free assessment and a written quote.</p>
+      <span class="label">Plans</span>
+      <h2 id="planTitle">Plans built around your business.</h2>
+      <p class="lede">Every plan starts with a free assessment and a written quote. No surprises.</p>
     </div>
     <div class="plans" id="planGrid"></div>
     <p class="plans-note" id="plansNote"></p>
@@ -689,7 +689,7 @@ footer ul a:hover{color:var(--accent-hi)}
         <div class="foot-brand"><img src="assets/gstreet-seal.webp" alt="G Street seal"><div><b style="font-family:var(--f-display)">G STREET <span style="color:var(--accent-hi)">iT</span></b><p style="color:var(--ink-3)">Small Business &amp; Personal iT Solutions</p></div></div>
         <p style="color:var(--ink-3);max-width:42ch">142 S Main St, Avilla, IN 46710. Serving Fort Wayne, northeast Indiana and Chicagoland. Remote support never outsourced.</p>
       </div>
-      <div><h4>Explore</h4><ul><li><a href="#services">Services</a></li><li><a href="#checkup">Tech Check-Up</a></li><li><a href="#plans">Plans &amp; pricing</a></li><li><a href="#faq">FAQ</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#services">Services</a></li><li><a href="#checkup">Tech Check-Up</a></li><li><a href="#plans">Plans</a></li><li><a href="#faq">FAQ</a></li></ul></div>
       <div><h4>G Street</h4><ul><li><a href="#contact">Contact us</a></li><li><a href="https://taxes.gstreetportal.com/">Taxes &amp; Bookkeeping</a></li><li><a href="https://gstreetdjs.com/">G Street DJs</a></li><li><a href="https://www.gstreetportal.com/home">G Street Portal</a></li></ul></div>
     </div>
     <div class="legal"><span>© <span id="yr"></span> G Street iT</span><span>gstreetit.com</span></div>
@@ -713,19 +713,18 @@ const CONFIG = {
   // Blank = preview mode (the form validates and shows success, nothing is sent).
   INQUIRY_ENDPOINT: "https://kyyzqqbmvjugfotukkoh.supabase.co/functions/v1/it-inquiry",  // gstreet-planner project
 
-  // PLACEHOLDER PRICES. Confirm or change before the site goes live.
-  // Set price to null to show "Custom quote" instead of a number.
+  // Prices are hidden on purpose (Tony, Dec 2026). price: null shows "Custom quote".
   PLANS: [
-    { name: "Home Tech Help", for: "Homes & individuals", price: 60, unit: "/ hour", blurb: "Fix-it help for the computers, Wi-Fi and gadgets at home.",
+    { name: "Home Tech Help", for: "Homes & individuals", price: null, unit: "", blurb: "Fix-it help for the computers, Wi-Fi and gadgets at home.",
       items: ["Remote or in-home visits", "Virus & pop-up cleanup", "New computer setup & data transfer", "Wi-Fi, printers & smart TVs", "Patient, plain-English help"], cta: "Book Home Help" },
-    { name: "Business Essentials", for: "1–15 users", price: 99, unit: "/ user / mo", blurb: "Your outsourced help desk with proactive monitoring built in.",
+    { name: "Business Essentials", for: "1–15 users", price: null, unit: "", blurb: "Your outsourced help desk with proactive monitoring built in.",
       items: ["Unlimited remote help desk", "24/7 monitoring & patching", "Managed antivirus / EDR", "Microsoft 365 user management", "Monthly health report"], cta: "Get a Free Assessment" },
-    { name: "Business Complete", for: "Growing teams", price: 119, unit: "/ user / mo", badge: "Most popular", feat: true, blurb: "Everything in Essentials plus on-site care and full protection.",
+    { name: "Business Complete", for: "Growing teams", price: null, unit: "", badge: "Most popular", feat: true, blurb: "Everything in Essentials plus on-site care and full protection.",
       items: ["Everything in Essentials", "On-site visits included", "Backup & disaster recovery", "Firewall & network management", "Security awareness training", "Quarterly tech planning"], cta: "Get a Free Assessment" },
     { name: "Projects", for: "One-time work", price: null, unit: "", blurb: "Flat-rate quotes for the bigger jobs.",
       items: ["Office networks & Wi-Fi", "Office moves & new buildouts", "Server & cloud migrations", "Security cameras & door access", "Microsoft 365 / email migrations"], cta: "Request a Quote" },
   ],
-  PLANS_NOTE: "Prices are starting points. Your free assessment gives you an exact written quote before any work begins.",
+  PLANS_NOTE: "Every quote is built around your needs. You get an exact written quote before any work begins.",
 
   EXPERIENCE: ["Walgreens", "USG", "Kmart", "AIG", "Bank of America", "Dell", "County government", "Police departments", "Fire departments", "Manufacturers", "Accounting firms", "Small businesses"],
   CITIES: [["Avilla", true], ["Kendallville"], ["Auburn"], ["Ligonier"], ["Garrett"], ["Fort Wayne"], ["Angola"], ["Chicago"], ["Chicagoland suburbs"]],
