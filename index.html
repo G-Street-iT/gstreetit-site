@@ -16,7 +16,7 @@
 <link rel="icon" href="assets/gstreet-seal.webp">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","additionalType":"https://en.wikipedia.org/wiki/Managed_services","name":"G Street iT","alternateName":"G Street iT Solutions","slogan":"We're looking for trouble!","url":"https://gstreetit.com/","logo":"https://gstreetit.com/assets/gstreet-seal.webp","description":"Managed IT, networking, cybersecurity and computer repair for small businesses and homes. Remote support from the USA, never outsourced.","address":{"@type":"PostalAddress","streetAddress":"142 S Main St","addressLocality":"Avilla","addressRegion":"IN","postalCode":"46710","addressCountry":"US"},"areaServed":[{"@type":"City","name":"Avilla, IN"},{"@type":"City","name":"Auburn, IN"},{"@type":"City","name":"Kendallville, IN"},{"@type":"City","name":"Fort Wayne, IN"},{"@type":"Place","name":"Chicagoland"}],"parentOrganization":{"@type":"Organization","name":"G Street Portal","url":"https://www.gstreetportal.com/"},"knowsAbout":["Managed IT services","Network installation","Cybersecurity","Computer repair","Microsoft 365","Data backup"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600&family=Unbounded:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Oswald:wght@400;500;600;700&family=Unbounded:wght@500;600;700;800&display=swap">
 <style>
 /* Layout: the G Street family's dark stage (same type system as gstreetdjs.com) re-tuned for IT.
    Hero = copy left, live "Trouble Patrol" street map right. Blue-grey = brand & actions; green = healthy; red = trouble. */
@@ -53,6 +53,7 @@ a{color:inherit}
 button,input,select,textarea{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--accent-hi);outline-offset:3px;border-radius:6px}
 h1,h2,h3{font-family:var(--f-display);font-weight:700;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:-.01em}
+h1,h2{font-family:var(--f-label);text-transform:uppercase;letter-spacing:.01em}
 h2{font-size:clamp(1.9rem,4.4vw,3.1rem)}
 h3{font-size:1.1rem;line-height:1.25}
 p{margin:0}
@@ -126,7 +127,7 @@ p{margin:0}
 .eyebrow{display:inline-flex;align-items:center;gap:10px;width:fit-content;padding:6px 14px 6px 10px;border:1px solid var(--line);border-radius:999px;font-family:var(--f-label);text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;color:var(--ink-2);background:rgba(16,18,22,.7)}
 .pulse{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 0 rgba(61,220,151,.6);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(61,220,151,0)}100%{box-shadow:0 0 0 0 rgba(61,220,151,0)}}
-.hero h1{font-size:clamp(2.5rem,6.4vw,5.1rem);font-weight:800;letter-spacing:-.025em;line-height:.98}
+.hero h1{font-size:clamp(2.5rem,6.4vw,5.1rem);font-weight:600;letter-spacing:.01em;word-spacing:.1em;line-height:1.02}
 .hero h1 .trouble{color:var(--accent-hi);position:relative;display:inline-block}
 .hero h1 .trouble::after{content:"";position:absolute;left:2%;right:2%;bottom:-.08em;height:.09em;background:repeating-linear-gradient(90deg,var(--accent) 0 .38em,transparent .38em .62em);opacity:.9;animation:road 1.6s linear infinite}
 @keyframes road{to{background-position:.62em 0}}
@@ -176,7 +177,7 @@ p{margin:0}
 @media (max-width:900px){.promise{grid-template-columns:1fr}}
 .promise-statement{display:grid;gap:22px;position:sticky;top:110px}
 @media (max-width:900px){.promise-statement{position:static}}
-.big-quote{font-family:var(--f-display);font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.15;font-weight:600;letter-spacing:-.01em}
+.big-quote{font-family:var(--f-label);font-size:clamp(1.8rem,3.8vw,2.8rem);line-height:1.1;font-weight:600;letter-spacing:.01em}
 .big-quote em{font-style:normal;color:var(--accent-hi)}
 .note{background:var(--deck);border:1px solid var(--line);border-radius:var(--r);padding:22px 24px;display:grid;gap:12px;color:var(--ink-2);max-width:56ch}
 .note .sig{display:flex;align-items:center;gap:12px;color:var(--ink);font-weight:600}
